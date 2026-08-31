@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- 訪問者通知 -->
+  <KCJK_Visitors_Friendly_Label>空城計 · 友好訪問者</KCJK_Visitors_Friendly_Label>
+  <KCJK_Visitors_Friendly_Text>{0} が {1} 人の訪問者を派遣し、記念碑の建造状況を視察します。彼らはこの壮大な建築物に興味を持ち、近づいています……</KCJK_Visitors_Friendly_Text>
+  <KCJK_Visitors_Hostile_Label>空城計 · 査察団</KCJK_Visitors_Hostile_Label>
+  <KCJK_Visitors_Hostile_Text>{0} が {1} 人の査察団を派遣し、記念碑を検査します。彼らの表情は険しく、ただならぬ気配が漂っています！</KCJK_Visitors_Hostile_Text>
+
+  <!-- 発見メッセージ -->
+  <KCJK_Discovered_Friendly>{0} の訪問者が記念碑内部に入り、中が空っぽであることを発見しました！空城計が露見しました！</KCJK_Discovered_Friendly>
+  <KCJK_Discovered_Hostile>{0} の査察団が記念碑が空っぽの壳であることを見破りました！彼らは激怒し、攻撃を開始しようとしています！</KCJK_Discovered_Hostile>
+
+  <!-- 後続メッセージ -->
+  <KCJK_Attack_Now>{0} の査察団が空城計を見破り、即座に襲撃に転じました！</KCJK_Attack_Now>
+  <KCJK_Retreat>{0} の訪問者は空城計に失望して撤退しました。</KCJK_Retreat>
+
+  <!-- 賄賂関連 -->
+  <KCJK_Bribe_Label>賄賂</KCJK_Bribe_Label>
+  <KCJK_Bribe_Desc>{0} シルバーで訪問者を買収します。確率で彼らは去り、状況を挽回できます。</KCJK_Bribe_Desc>
+  <KCJK_Bribe_Title>訪問者への賄賂</KCJK_Bribe_Title>
+  <KCJK_Bribe_Text>{0} シルバーを支払って訪問者を買収します。\n\n成功率：{1}%</KCJK_Bribe_Text>
+  <KCJK_Bribe_NoSilver>賄賂に必要なシルバーが不足しています。</KCJK_Bribe_NoSilver>
+  <KCJK_Bribe_Confirm>賄賂を贈る</KCJK_Bribe_Confirm>
+  <KCJK_Bribe_Cancel>キャンセル</KCJK_Bribe_Cancel>
+  <KCJK_Bribe_Success>賄賂成功！訪問者は満足して去りました。空城計は露見せず、記念碑クエストは続行されます！</KCJK_Bribe_Success>
+  <KCJK_Bribe_Fail>賄賂失敗！訪問者は申し出を拒否し、状況は挽回できません。</KCJK_Bribe_Fail>
+
+  <!-- 歌舞表演関連 -->
+  <KCJK_Performance_Label>歌舞表演</KCJK_Performance_Label>
+  <KCJK_Performance_Desc>謁見の間で訪問者に歌舞を披露します。確率で彼らは満足して去り、状況を挽回できます。謁見の間（玉座）が必要です。</KCJK_Performance_Desc>
+  <KCJK_Performance_Title>歌舞表演</KCJK_Performance_Title>
+  <KCJK_Performance_Text>謁見の間で訪問者に華やかな歌舞を披露します。\n\n成功率：{0}%</KCJK_Performance_Text>
+  <KCJK_Performance_Confirm>表演を開催</KCJK_Performance_Confirm>
+  <KCJK_Performance_Cancel>キャンセル</KCJK_Performance_Cancel>
+  <KCJK_Performance_Success>歌舞表演は大成功！訪問者は魅了され、満足して去りました。空城計は露見しませんでした！</KCJK_Performance_Success>
+  <KCJK_Performance_Fail>表演は訪問者の心を動かせませんでした。状況は挽回できません。</KCJK_Performance_Fail>
+  <KCJK_NoThroneRoom>歌舞表演を行うには謁見の間（玉座）が必要です。</KCJK_NoThroneRoom>
+
+  <!-- 挽回成功メッセージ -->
+  <KCJK_Salvage_Success>状況を挽回しました！訪問者は去り、空城計は引き続き通用しています。</KCJK_Salvage_Success>
+
+  <!-- 設定 -->
+  <KCJK_Settings_Category>空城計:看破 (Empty Fort: Discernment)</KCJK_Settings_Category>
+  <KCJK_Settings_SizeThreshold>訪問者機構を発動する記念碑のサイズ閾値（超過で看破）: {0}×{0}</KCJK_Settings_SizeThreshold>
+  <KCJK_Settings_VisitorChance>訪問者の1日あたりの到着確率（%）: {0}%</KCJK_Settings_VisitorChance>
+  <KCJK_Settings_LowGoodwill>低友好度閾値（未満 = 査察団、発見で襲撃）: {0}</KCJK_Settings_LowGoodwill>
+  <KCJK_Settings_BribeSilver>賄賂に必要なシルバー: {0}</KCJK_Settings_BribeSilver>
+  <KCJK_Settings_SuccessChance>賄賂/歌舞の成功率（%）: {0}%</KCJK_Settings_SuccessChance>
+  <KCJK_Settings_Note>注：このMODは「空城計」の拡張MODです。ベースMOD「空城計」が必要です。訪問者が記念碑内部に入ると空城計が露見します。低友好度派閥は査察団（発見で襲撃）、高友好度派閥は友好訪問者（発見で撤退）を派遣します。賄賂（シルバー消費）または歌舞表演（玉座が必要）で確率で状況を挽回し、記念碑クエストを続行できます。</KCJK_Settings_Note>
+</LanguageData>

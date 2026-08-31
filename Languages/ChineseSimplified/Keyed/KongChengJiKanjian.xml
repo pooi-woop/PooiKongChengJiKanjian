@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- 访客通知 -->
+  <KCJK_Visitors_Friendly_Label>空城计 · 友善访客</KCJK_Visitors_Friendly_Label>
+  <KCJK_Visitors_Friendly_Text>{0} 派来了 {1} 名访客，前来验收纪念碑的建造情况。他们似乎对这座宏伟建筑颇感兴趣，正在向它走去……</KCJK_Visitors_Friendly_Text>
+  <KCJK_Visitors_Hostile_Label>空城计 · 验收团</KCJK_Visitors_Hostile_Label>
+  <KCJK_Visitors_Hostile_Text>{0} 派出了 {1} 人的验收团前来检查纪念碑。他们面色不善，来者不善！</KCJK_Visitors_Hostile_Text>
+
+  <!-- 发现消息 -->
+  <KCJK_Discovered_Friendly>{0} 的访客走进了纪念碑内部，发现里面空无一物！空城计败露！</KCJK_Discovered_Friendly>
+  <KCJK_Discovered_Hostile>{0} 的验收团发现纪念碑是一座空壳！他们勃然大怒，准备发动袭击！</KCJK_Discovered_Hostile>
+
+  <!-- 后续消息 -->
+  <KCJK_Attack_Now>{0} 的验收团发现了真相，立即转为袭击！</KCJK_Attack_Now>
+  <KCJK_Retreat>{0} 的访客发现空城计后失望地撤离了。</KCJK_Retreat>
+
+  <!-- 行贿相关 -->
+  <KCJK_Bribe_Label>行贿</KCJK_Bribe_Label>
+  <KCJK_Bribe_Desc>花费 {0} 银币贿赂访客，有概率让他们离开并挽回局面。</KCJK_Bribe_Desc>
+  <KCJK_Bribe_Title>行贿访客</KCJK_Bribe_Title>
+  <KCJK_Bribe_Text>花费 {0} 银币贿赂访客。\n\n成功率：{1}%</KCJK_Bribe_Text>
+  <KCJK_Bribe_NoSilver>银币不足，无法行贿。</KCJK_Bribe_NoSilver>
+  <KCJK_Bribe_Confirm>行贿</KCJK_Bribe_Confirm>
+  <KCJK_Bribe_Cancel>取消</KCJK_Bribe_Cancel>
+  <KCJK_Bribe_Success>行贿成功！访客满意地离开了，空城计未被揭穿，纪念碑任务继续！</KCJK_Bribe_Success>
+  <KCJK_Bribe_Fail>行贿失败！访客拒绝了贿赂，局面无法挽回。</KCJK_Bribe_Fail>
+
+  <!-- 歌舞表演相关 -->
+  <KCJK_Performance_Label>歌舞表演</KCJK_Performance_Label>
+  <KCJK_Performance_Desc>在谒见厅为访客举行歌舞表演，有概率让他们满意离开并挽回局面。需要谒见厅（王座）。</KCJK_Performance_Desc>
+  <KCJK_Performance_Title>歌舞表演</KCJK_Performance_Title>
+  <KCJK_Performance_Text>在谒见厅为访客举行一场盛大的歌舞表演。\n\n成功率：{0}%</KCJK_Performance_Text>
+  <KCJK_Performance_Confirm>举行表演</KCJK_Performance_Confirm>
+  <KCJK_Performance_Cancel>取消</KCJK_Performance_Cancel>
+  <KCJK_Performance_Success>歌舞表演大获成功！访客陶醉其中，满意地离开了，空城计未被揭穿！</KCJK_Performance_Success>
+  <KCJK_Performance_Fail>表演未能打动访客，局面无法挽回。</KCJK_Performance_Fail>
+  <KCJK_NoThroneRoom>需要谒见厅（王座）才能举行歌舞表演。</KCJK_NoThroneRoom>
+
+  <!-- 挽回成功消息 -->
+  <KCJK_Salvage_Success>局面已挽回！访客离开了，空城计继续瞒天过海。</KCJK_Salvage_Success>
+
+  <!-- 设置页面 -->
+  <KCJK_Settings_Category>空城计:看破 (Empty Fort: Discernment)</KCJK_Settings_Category>
+  <KCJK_Settings_SizeThreshold>触发访客机制的纪念碑大小阈值（超过此尺寸触发看破）: {0}×{0}</KCJK_Settings_SizeThreshold>
+  <KCJK_Settings_VisitorChance>访客每日到达概率（百分比）: {0}%</KCJK_Settings_VisitorChance>
+  <KCJK_Settings_LowGoodwill>低好感阈值（低于此值 = 验收团，发现即袭击）: {0}</KCJK_Settings_LowGoodwill>
+  <KCJK_Settings_BribeSilver>行贿所需银币数量: {0}</KCJK_Settings_BribeSilver>
+  <KCJK_Settings_SuccessChance>行贿/歌舞成功率（百分比）: {0}%</KCJK_Settings_SuccessChance>
+  <KCJK_Settings_Note>说明：本模组是「空城计」的拓展，需同时启用「空城计」本体。访客到达后进入纪念碑内部即触发看破，低好感派系派验收团（发现即袭击），高好感派系派友好访客（发现后撤离）。可通过行贿（消耗银币）或歌舞表演（需谒见厅）有概率挽回局面，纪念碑任务继续。</KCJK_Settings_Note>
+</LanguageData>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Visitor notifications -->
+  <KCJK_Visitors_Friendly_Label>Empty Fort · Friendly Visitors</KCJK_Visitors_Friendly_Label>
+  <KCJK_Visitors_Friendly_Text>{0} has sent {1} visitors to inspect the monument construction. They seem interested in this grand structure and are approaching it...</KCJK_Visitors_Friendly_Text>
+  <KCJK_Visitors_Hostile_Label>Empty Fort · Inspection Team</KCJK_Visitors_Hostile_Label>
+  <KCJK_Visitors_Hostile_Text>{0} has dispatched an inspection team of {1} to check the monument. They don't look friendly!</KCJK_Visitors_Hostile_Text>
+
+  <!-- Discovery messages -->
+  <KCJK_Discovered_Friendly>The visitors from {0} walked inside the monument and found it completely empty! The Empty Fort strategy has been exposed!</KCJK_Discovered_Friendly>
+  <KCJK_Discovered_Hostile> The inspection team from {0} discovered the monument is a hollow shell! They are enraged and preparing to attack!</KCJK_Discovered_Hostile>
+
+  <!-- Follow-up messages -->
+  <KCJK_Attack_Now>The inspection team from {0} has seen through the deception and immediately turns hostile!</KCJK_Attack_Now>
+  <KCJK_Retreat>Disappointed, the visitors from {0} retreat after discovering the empty fort.</KCJK_Retreat>
+
+  <!-- Bribe -->
+  <KCJK_Bribe_Label>Bribe</KCJK_Bribe_Label>
+  <KCJK_Bribe_Desc>Spend {0} silver to bribe the visitors. They may leave and save the situation.</KCJK_Bribe_Desc>
+  <KCJK_Bribe_Title>Bribe the Visitors</KCJK_Bribe_Title>
+  <KCJK_Bribe_Text>Spend {0} silver to bribe the visitors.\n\nSuccess chance: {1}%</KCJK_Bribe_Text>
+  <KCJK_Bribe_NoSilver>Not enough silver to bribe.</KCJK_Bribe_NoSilver>
+  <KCJK_Bribe_Confirm>Bribe</KCJK_Bribe_Confirm>
+  <KCJK_Bribe_Cancel>Cancel</KCJK_Bribe_Cancel>
+  <KCJK_Bribe_Success>Bribe successful! The visitors leave satisfied, the Empty Fort remains undetected, and the monument quest continues!</KCJK_Bribe_Success>
+  <KCJK_Bribe_Fail>Bribe failed! The visitors refuse the offering, and the situation is beyond saving.</KCJK_Bribe_Fail>
+
+  <!-- Performance -->
+  <KCJK_Performance_Label>Performance</KCJK_Performance_Label>
+  <KCJK_Performance_Desc>Hold a grand performance in the throne room for the visitors. They may be impressed and leave, saving the situation. Requires a throne room.</KCJK_Performance_Desc>
+  <KCJK_Performance_Title>Grand Performance</KCJK_Performance_Title>
+  <KCJK_Performance_Text>Hold a magnificent performance in the throne room for the visitors.\n\nSuccess chance: {0}%</KCJK_Performance_Text>
+  <KCJK_Performance_Confirm>Hold Performance</KCJK_Performance_Confirm>
+  <KCJK_Performance_Cancel>Cancel</KCJK_Performance_Cancel>
+  <KCJK_Performance_Success>The performance was a triumph! The visitors are enchanted and leave satisfied, the Empty Fort remains undetected!</KCJK_Performance_Success>
+  <KCJK_Performance_Fail>The performance failed to impress the visitors. The situation is beyond saving.</KCJK_Performance_Fail>
+  <KCJK_NoThroneRoom>A throne room is required to hold a performance.</KCJK_NoThroneRoom>
+
+  <!-- Salvage success -->
+  <KCJK_Salvage_Success>Situation salvaged! The visitors have left, and the Empty Fort continues to deceive.</KCJK_Salvage_Success>
+
+  <!-- Settings -->
+  <KCJK_Settings_Category>Empty Fort: Discernment (空城计:看破)</KCJK_Settings_Category>
+  <KCJK_Settings_SizeThreshold>Monument size threshold for visitor mechanic (exceeds this = discernment): {0}×{0}</KCJK_Settings_SizeThreshold>
+  <KCJK_Settings_VisitorChance>Daily visitor arrival chance (percentage): {0}%</KCJK_Settings_VisitorChance>
+  <KCJK_Settings_LowGoodwill>Low goodwill threshold (below this = inspection team, attacks on discovery): {0}</KCJK_Settings_LowGoodwill>
+  <KCJK_Settings_BribeSilver>Silver cost for bribe: {0}</KCJK_Settings_BribeSilver>
+  <KCJK_Settings_SuccessChance>Bribe/Performance success rate (percentage): {0}%</KCJK_Settings_SuccessChance>
+  <KCJK_Settings_Note>Note: This is an extension mod for "Empty Fort Strategy (空城计)". Requires the base mod. When visitors enter the monument interior, the Empty Fort is exposed. Low goodwill factions send inspection teams (attack on discovery), high goodwill factions send friendly visitors (retreat on discovery). Bribe (costs silver) or Performance (requires throne room) can salvage the situation with a chance of success, allowing the monument quest to continue.</KCJK_Settings_Note>
+</LanguageData>

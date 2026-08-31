@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>pooiwoop.kongchengji.kanjian</packageId>
+
+  <name>空城计:看破 (Empty Fort: Discernment)</name>
+
+  <author>PooiWoop</author>
+
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>pooiwoop.kongchengji</packageId>
+      <displayName>空城计 (The Empty Fort Strategy)</displayName>
+      <downloadUrl>https://github.com/pooi-woop/PooiKongChengJi</downloadUrl>
+    </li>
+    <li>
+      <packageId>ludeon.rimworld.royalty</packageId>
+      <displayName>RimWorld - Royalty</displayName>
+    </li>
+  </modDependencies>
+
+  <description>空城计拓展模组：当纪念碑任务规模超过 13x13（可调）时，委托派系会派访客来实地验收。访客闲逛到建筑内部时必被看破！低好感派系派来大批"验收团"，发现即转为袭击；高好感派系只派 5 人，发现后撤离。可通过行贿或歌舞表演（需谒见厅）有 50% 概率挽回局面。
+
+扩展设置：
+· 纪念碑大小阈值 0~100（默认 13×13）。
+· 访客每日到达概率 0~100%（默认 5%）。
+· 行贿金额 0~5000（默认 500 银）。
+· 行贿/歌舞成功率 0~100%（默认 50%）。
+
+虚实之间，人心难测。</description>
+</ModMetaData>
