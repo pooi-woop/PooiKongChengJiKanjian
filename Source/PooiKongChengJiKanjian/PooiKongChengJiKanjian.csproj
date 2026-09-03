@@ -16,7 +16,7 @@
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(RimWorldPath)' == ''">
-    <RimWorldPath>e:\steam\steamapps\common\RimWorld</RimWorldPath>
+    <RimWorldPath>$(MSBuildThisFileDirectory)..\..\..\..\..\RimWorld</RimWorldPath>
   </PropertyGroup>
 
   <ItemGroup>
@@ -49,7 +49,7 @@
       <Private>false</Private>
     </Reference>
     <Reference Include="PooiKongChengJi">
-      <HintPath>$(MSBuildThisFileDirectory)..\..\..\PooiKongChengJi\Assemblies\PooiKongChengJi.dll</HintPath>
+      <HintPath>$(MSBuildThisFileDirectory)..\..\..\TheEmptyFortStrategy-KongChengJi\Assemblies\PooiKongChengJi.dll</HintPath>
       <Private>false</Private>
     </Reference>
   </ItemGroup>

@@ -2,9 +2,9 @@
 <LanguageData>
   <!-- 訪問者通知 -->
   <KCJK_Visitors_Friendly_Label>空城計 · 友好訪問者</KCJK_Visitors_Friendly_Label>
-  <KCJK_Visitors_Friendly_Text>{0} が {1} 人の訪問者を派遣し、記念碑の建造状況を視察します。彼らはこの壮大な建築物に興味を持ち、近づいています……</KCJK_Visitors_Friendly_Text>
+  <KCJK_Visitors_Friendly_Text>{0} が {1} 人の訪問者を派遣し、記念碑の建造状況を視察します。彼らはこの壮大な建築物に興味を持ち、近づいています……\n\n空城計は必ず露見するとは限りません——賄賂を試したり歌舞表演（玉座が必要）を披露したりすれば、露見せずに状況を挽回できる可能性があります。</KCJK_Visitors_Friendly_Text>
   <KCJK_Visitors_Hostile_Label>空城計 · 査察団</KCJK_Visitors_Hostile_Label>
-  <KCJK_Visitors_Hostile_Text>{0} が {1} 人の査察団を派遣し、記念碑を検査します。彼らの表情は険しく、ただならぬ気配が漂っています！</KCJK_Visitors_Hostile_Text>
+  <KCJK_Visitors_Hostile_Text>{0} が {1} 人の査察団を派遣し、記念碑を検査します。彼らの表情は険しく、ただならぬ気配が漂っています！\n\n空城計は必ず失敗するとは限りません——賄賂を試せば、露見せずに査察団を去らせられる可能性があります。</KCJK_Visitors_Hostile_Text>
 
   <!-- 発見メッセージ -->
   <KCJK_Discovered_Friendly>{0} の訪問者が記念碑内部に入り、中が空っぽであることを発見しました！空城計が露見しました！</KCJK_Discovered_Friendly>
@@ -16,12 +16,20 @@
 
   <!-- 賄賂関連 -->
   <KCJK_Bribe_Label>賄賂</KCJK_Bribe_Label>
-  <KCJK_Bribe_Desc>{0} シルバーで訪問者を買収します。確率で彼らは去り、状況を挽回できます。</KCJK_Bribe_Desc>
+  <KCJK_Bribe_Desc>{0} シルバーを消費してコロニストを派遣し、訪問者を買収します。確率で彼らは去り、状況を挽回できます。社交スキルが高いほど成功しやすくなります。</KCJK_Bribe_Desc>
+  <KCJK_Bribe_InProgress>賄賂進行中…行賄者が到着するのを待っています。</KCJK_Bribe_InProgress>
   <KCJK_Bribe_Title>訪問者への賄賂</KCJK_Bribe_Title>
-  <KCJK_Bribe_Text>{0} シルバーを支払って訪問者を買収します。\n\n成功率：{1}%</KCJK_Bribe_Text>
+  <KCJK_Bribe_Text>賄賂はもはやクリック一発ではありません——コロニストを指定して実際に訪問者の元まで歩かせる必要があります。費用は {0} シルバーです。\n\n成功率は行賄者の社交スキルに依存します：社交スキルが高いほど成功しやすくなります。</KCJK_Bribe_Text>
+  <KCJK_Bribe_Balance>賄賂には {0} シルバーが必要です（コロニーは現在 {1} シルバー所持）。</KCJK_Bribe_Balance>
+  <KCJK_Bribe_SelectPawn>行賄者を選択（社交スキルが高いほど成功率が高い）：</KCJK_Bribe_SelectPawn>
+  <KCJK_Bribe_Row>{0} · 社交 {1}\n成功率 {2}%</KCJK_Bribe_Row>
+  <KCJK_Bribe_SelectHint>先に上の一覧から行賄者を選択してください。</KCJK_Bribe_SelectHint>
+  <KCJK_Bribe_NoBriber>派遣できるコロニストがいません。</KCJK_Bribe_NoBriber>
+  <KCJK_Bribe_NoTarget>接触できる訪問者がいないため、賄賂できません。</KCJK_Bribe_NoTarget>
   <KCJK_Bribe_NoSilver>賄賂に必要なシルバーが不足しています。</KCJK_Bribe_NoSilver>
-  <KCJK_Bribe_Confirm>賄賂を贈る</KCJK_Bribe_Confirm>
+  <KCJK_Bribe_Confirm>派遣して賄賂</KCJK_Bribe_Confirm>
   <KCJK_Bribe_Cancel>キャンセル</KCJK_Bribe_Cancel>
+  <KCJK_Bribe_Dispatched>{0} がシルバーを携えて訪問者を買収に向かいました。</KCJK_Bribe_Dispatched>
   <KCJK_Bribe_Success>賄賂成功！訪問者は満足して去りました。空城計は露見せず、記念碑クエストは続行されます！</KCJK_Bribe_Success>
   <KCJK_Bribe_Fail>賄賂失敗！訪問者は申し出を拒否し、状況は挽回できません。</KCJK_Bribe_Fail>
 
@@ -34,6 +42,7 @@
   <KCJK_Performance_Cancel>キャンセル</KCJK_Performance_Cancel>
   <KCJK_Performance_Success>歌舞表演は大成功！訪問者は魅了され、満足して去りました。空城計は露見しませんでした！</KCJK_Performance_Success>
   <KCJK_Performance_Fail>表演は訪問者の心を動かせませんでした。状況は挽回できません。</KCJK_Performance_Fail>
+  <KCJK_Performance_Locked_Tech>この能力を使うには「歌舞表演」テクノロジーを研究する必要があります。</KCJK_Performance_Locked_Tech>
   <KCJK_NoThroneRoom>歌舞表演を行うには謁見の間（玉座）が必要です。</KCJK_NoThroneRoom>
 
   <!-- 挽回成功メッセージ -->
@@ -44,7 +53,21 @@
   <KCJK_Settings_SizeThreshold>訪問者機構を発動する記念碑のサイズ閾値（超過で看破）: {0}×{0}</KCJK_Settings_SizeThreshold>
   <KCJK_Settings_VisitorChance>訪問者の1日あたりの到着確率（%）: {0}%</KCJK_Settings_VisitorChance>
   <KCJK_Settings_LowGoodwill>低友好度閾値（未満 = 査察団、発見で襲撃）: {0}</KCJK_Settings_LowGoodwill>
-  <KCJK_Settings_BribeSilver>賄賂に必要なシルバー: {0}</KCJK_Settings_BribeSilver>
+  <KCJK_Settings_BribeFactor>賄賂額 = クエストポイント × 係数: {0}</KCJK_Settings_BribeFactor>
+  <KCJK_Settings_HostileBribeMult>査察団（敵対派閥）の賄賂倍率: {0}</KCJK_Settings_HostileBribeMult>
   <KCJK_Settings_SuccessChance>賄賂/歌舞の成功率（%）: {0}%</KCJK_Settings_SuccessChance>
-  <KCJK_Settings_Note>注：このMODは「空城計」の拡張MODです。ベースMOD「空城計」が必要です。訪問者が記念碑内部に入ると空城計が露見します。低友好度派閥は査察団（発見で襲撃）、高友好度派閥は友好訪問者（発見で撤退）を派遣します。賄賂（シルバー消費）または歌舞表演（玉座が必要）で確率で状況を挽回し、記念碑クエストを続行できます。</KCJK_Settings_Note>
+  <KCJK_Settings_SocialBonus>賄賂：成功率への社交の影響（社交1レベルあたりの%): {0}</KCJK_Settings_SocialBonus>
+  <KCJK_Settings_Note>注：このMODは「空城計」の拡張MODです。ベースMOD「空城計」が必要です。訪問者が記念碑内部に入ると空城計が露見します。低友好度派閥は査察団（発見で襲撃）、高友好度派閥は友好訪問者（発見で撤退）を派遣します。賄賂（シルバー消費＋コロニストを派遣、社交スキルが高いほど成功しやすい）で確率に状況を挽回できます；歌舞表演は「歌舞表演」テクノロジーの研究で解放され、さらに謁見の間（玉座）が必要です。</KCJK_Settings_Note>
+
+  <!-- 設定項目のツールチップ -->
+  <KCJK_Settings_SizeThreshold_Tooltip>旧バージョンから残した互換用オプションです。看破を有効にすると、訪問者による看破は空城計を採用したすべての記念碑にサイズに関係なく適用されます。このスライダーは訪問者の発動に影響せず、旧セーブ/旧設定との互換のためだけに残しています。</KCJK_Settings_SizeThreshold_Tooltip>
+  <KCJK_Settings_VisitorChance_Tooltip>訪問者の1日あたりの到着確率。看破を有効にすると、この確率がベースMODの「保護期間中の1日あたりの発見確率」を完全に置き換えます：保護期間中、毎日この確率で判定し、成功すると委託派閥が訪問者を派遣して実地検分し、訪問者が記念碑内部に入ると空城計が露見します。ベースMODの1日あたりの発見確率は無効になります。0% にすると訪問者は派遣されず、空城計も露見しません。</KCJK_Settings_VisitorChance_Tooltip>
+  <KCJK_Settings_LowGoodwill_Tooltip>派閥の友好度がこの値未満の場合、『査察団』（現在の襲撃ポイントに相当する人数）が派遣され、看破されると即座に襲撃に転じます。この値以上の場合は友好訪問者5人のみが派遣され、看破されると失望して撤退します。</KCJK_Settings_LowGoodwill_Tooltip>
+  <KCJK_Settings_BribeFactor_Tooltip>訪問者に看破された後、賄賂に必要なシルバーは次のように計算されます：賄賂額 = クエストポイント × この係数。クエストポイントが大きいほど記念碑クエストは難しく、賄賂額も高くなります（原版のポイント別難易度計算に準拠）。</KCJK_Settings_BribeFactor_Tooltip>
+  <KCJK_Settings_HostileBribeMult_Tooltip>査察団（低友好度派閥）の賄賂額に適用される倍率。査察団は人数が多く脅威も大きいため、既定では高め（2倍）に設定されています。ここで上下に調整できます。1 にすると友好訪問者と同じ額になります。</KCJK_Settings_HostileBribeMult_Tooltip>
+  <KCJK_Settings_SuccessChance_Tooltip>賄賂または歌舞表演で状況を挽回できる基準成功率。賄賂の場合、実際の成功率は派遣した行賄者の社交スキルに応じて変動します：社交5が基準となり、社交が1高くなるごとに「社交の影響」の値だけ上昇し、1低くなるごとに低下します（最終は10%～100%の範囲）。</KCJK_Settings_SuccessChance_Tooltip>
+  <KCJK_Settings_SocialBonus_Tooltip>賄賂の成功率が行賄者の社交スキルに応じて変動する幅（社交1レベルあたりの%）。社交5が基準（成功率＝「賄賂/歌舞の成功率」設定）で、社交が高いほど成功率が上がり、低いほど下がります。0にすると社交が賄賂の成功率に影響しなくなります。</KCJK_Settings_SocialBonus_Tooltip>
+
+  <!-- 「空城計」ベースMODの設定ウィンドウに表示する注意（看破が実行時に注入） -->
+  <KCJK_Settings_BaseDiscoverHidden_Note>注意：看破拡張MODが有効です。ベースMODの「保護期間中の1日あたりの発見確率」は訪問者による看破メカニズムに置き換えられ、ここには表示されません。「訪問者の1日あたりの到着確率」は看破拡張MODの設定で調整してください。</KCJK_Settings_BaseDiscoverHidden_Note>
 </LanguageData>

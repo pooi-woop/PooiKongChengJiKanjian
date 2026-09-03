@@ -27,13 +27,26 @@
     </li>
   </modDependencies>
 
-  <description>空城计拓展模组：当纪念碑任务规模超过 13x13（可调）时，委托派系会派访客来实地验收。访客闲逛到建筑内部时必被看破！低好感派系派来大批"验收团"，发现即转为袭击；高好感派系只派 5 人，发现后撤离。可通过行贿或歌舞表演（需谒见厅）有 50% 概率挽回局面。
+  <description>空城计拓展模组：启用后，访客看破取代本体「保护期内每天被发现概率」——委托派系按「访客每日到达概率」派访客实地验收，访客走进建筑内部即被看破！低好感派系派来大批"验收团"，发现即转为袭击；高好感派系只派 5 人，发现后撤离。可通过行贿或歌舞表演有概率挽回局面。歌舞表演为后置科技：需先研究本体「空城计」，再研究「歌舞表演」科技解锁（解锁时会提示需要谒见厅），且需谒见厅（王座）方可施展。访客看破对所有采用空城计的纪念碑生效（大小阈值滑条仅作兼容保留）。
 
-扩展设置：
-· 纪念碑大小阈值 0~100（默认 13×13）。
+扩展设置（悬停滑条可查看完整说明）：
 · 访客每日到达概率 0~100%（默认 5%）。
+· 低好感阈值（默认 30）。
 · 行贿金额 0~5000（默认 500 银）。
 · 行贿/歌舞成功率 0~100%（默认 50%）。
 
-虚实之间，人心难测。</description>
+虚实之间，人心难测。
+
+---
+ENGLISH
+
+An extension to the Empty City Strategy mod. When a monument quest exceeds 13x13 in scale (adjustable), the questing faction sends visitors on a live inspection. A visitor strolling into the building's interior is guaranteed to see through the trick! Low-relation factions send a large "inspection team" that turns into a raid upon discovery; high-relation factions send only 5 people who withdraw after detecting it. You can try to salvage the situation with a 50% chance via bribery or a dance performance. The dance performance is a post-technology: research the base "Empty Fort Strategy", then the "Grand Performance" technology (unlock prompts that a throne room is needed), and it additionally requires a throne room.
+
+EXTENDED SETTINGS:
+· Monument size threshold 0~100 (default 13×13).
+· Daily visitor arrival chance 0~100% (default 5%).
+· Bribe amount 0~5000 (default 500 silver).
+· Bribe/dance success chance 0~100% (default 50%).
+
+Between appearance and truth, the human heart is hard to read.</description>
 </ModMetaData>

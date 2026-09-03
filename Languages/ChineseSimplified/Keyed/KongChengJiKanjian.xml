@@ -2,9 +2,9 @@
 <LanguageData>
   <!-- 访客通知 -->
   <KCJK_Visitors_Friendly_Label>空城计 · 友善访客</KCJK_Visitors_Friendly_Label>
-  <KCJK_Visitors_Friendly_Text>{0} 派来了 {1} 名访客，前来验收纪念碑的建造情况。他们似乎对这座宏伟建筑颇感兴趣，正在向它走去……</KCJK_Visitors_Friendly_Text>
+  <KCJK_Visitors_Friendly_Text>{0} 派来了 {1} 名访客，前来验收纪念碑的建造情况。他们似乎对这座宏伟建筑颇感兴趣，正在向它走去……\n\n空城计并非必然败露——你仍可尝试行贿或歌舞表演，有机会挽回局面而不被发现。</KCJK_Visitors_Friendly_Text>
   <KCJK_Visitors_Hostile_Label>空城计 · 验收团</KCJK_Visitors_Hostile_Label>
-  <KCJK_Visitors_Hostile_Text>{0} 派出了 {1} 人的验收团前来检查纪念碑。他们面色不善，来者不善！</KCJK_Visitors_Hostile_Text>
+  <KCJK_Visitors_Hostile_Text>{0} 派出了 {1} 人的验收团前来检查纪念碑。他们面色不善，来者不善！\n\n空城计并非必败——你仍可尝试行贿，有机会让验收团离开而不被发现。</KCJK_Visitors_Hostile_Text>
 
   <!-- 发现消息 -->
   <KCJK_Discovered_Friendly>{0} 的访客走进了纪念碑内部，发现里面空无一物！空城计败露！</KCJK_Discovered_Friendly>
@@ -16,12 +16,20 @@
 
   <!-- 行贿相关 -->
   <KCJK_Bribe_Label>行贿</KCJK_Bribe_Label>
-  <KCJK_Bribe_Desc>花费 {0} 银币贿赂访客，有概率让他们离开并挽回局面。</KCJK_Bribe_Desc>
+  <KCJK_Bribe_Desc>花费 {0} 银币并指派一名殖民者前往贿赂访客，有概率让他们离开并挽回局面。社交等级越高越容易成功。</KCJK_Bribe_Desc>
+  <KCJK_Bribe_InProgress>行贿正在进行中，等待行贿者抵达…</KCJK_Bribe_InProgress>
   <KCJK_Bribe_Title>行贿访客</KCJK_Bribe_Title>
-  <KCJK_Bribe_Text>花费 {0} 银币贿赂访客。\n\n成功率：{1}%</KCJK_Bribe_Text>
+  <KCJK_Bribe_Text>行贿不再只是点一下——你需要指派一名殖民者亲自走到访客面前进行。花费 {0} 银币。\n\n行贿成功率取决于行贿者的社交等级：社交等级越高，越容易成功。</KCJK_Bribe_Text>
+  <KCJK_Bribe_Balance>行贿需要 {0} 银币（殖民地现有 {1} 银币）。</KCJK_Bribe_Balance>
+  <KCJK_Bribe_SelectPawn>选择行贿者（社交等级越高成功率越高）：</KCJK_Bribe_SelectPawn>
+  <KCJK_Bribe_Row>{0} · 社交 {1}\n行贿成功率 {2}%</KCJK_Bribe_Row>
+  <KCJK_Bribe_SelectHint>请先在上方选择一名行贿者。</KCJK_Bribe_SelectHint>
+  <KCJK_Bribe_NoBriber>没有可派遣的殖民者。</KCJK_Bribe_NoBriber>
+  <KCJK_Bribe_NoTarget>没有可接触的访客，无法行贿。</KCJK_Bribe_NoTarget>
   <KCJK_Bribe_NoSilver>银币不足，无法行贿。</KCJK_Bribe_NoSilver>
-  <KCJK_Bribe_Confirm>行贿</KCJK_Bribe_Confirm>
+  <KCJK_Bribe_Confirm>派遣行贿</KCJK_Bribe_Confirm>
   <KCJK_Bribe_Cancel>取消</KCJK_Bribe_Cancel>
+  <KCJK_Bribe_Dispatched>{0} 已携带银币前往行贿访客了。</KCJK_Bribe_Dispatched>
   <KCJK_Bribe_Success>行贿成功！访客满意地离开了，空城计未被揭穿，纪念碑任务继续！</KCJK_Bribe_Success>
   <KCJK_Bribe_Fail>行贿失败！访客拒绝了贿赂，局面无法挽回。</KCJK_Bribe_Fail>
 
@@ -34,6 +42,7 @@
   <KCJK_Performance_Cancel>取消</KCJK_Performance_Cancel>
   <KCJK_Performance_Success>歌舞表演大获成功！访客陶醉其中，满意地离开了，空城计未被揭穿！</KCJK_Performance_Success>
   <KCJK_Performance_Fail>表演未能打动访客，局面无法挽回。</KCJK_Performance_Fail>
+  <KCJK_Performance_Locked_Tech>需先研究「歌舞表演」科技才能使用此项能力。</KCJK_Performance_Locked_Tech>
   <KCJK_NoThroneRoom>需要谒见厅（王座）才能举行歌舞表演。</KCJK_NoThroneRoom>
 
   <!-- 挽回成功消息 -->
@@ -44,7 +53,21 @@
   <KCJK_Settings_SizeThreshold>触发访客机制的纪念碑大小阈值（超过此尺寸触发看破）: {0}×{0}</KCJK_Settings_SizeThreshold>
   <KCJK_Settings_VisitorChance>访客每日到达概率（百分比）: {0}%</KCJK_Settings_VisitorChance>
   <KCJK_Settings_LowGoodwill>低好感阈值（低于此值 = 验收团，发现即袭击）: {0}</KCJK_Settings_LowGoodwill>
-  <KCJK_Settings_BribeSilver>行贿所需银币数量: {0}</KCJK_Settings_BribeSilver>
+  <KCJK_Settings_BribeFactor>行贿金额 = 任务点数 × 此系数: {0}</KCJK_Settings_BribeFactor>
+  <KCJK_Settings_HostileBribeMult>验收团（敌对派系）行贿金额倍率: {0}</KCJK_Settings_HostileBribeMult>
   <KCJK_Settings_SuccessChance>行贿/歌舞成功率（百分比）: {0}%</KCJK_Settings_SuccessChance>
-  <KCJK_Settings_Note>说明：本模组是「空城计」的拓展，需同时启用「空城计」本体。访客到达后进入纪念碑内部即触发看破，低好感派系派验收团（发现即袭击），高好感派系派友好访客（发现后撤离）。可通过行贿（消耗银币）或歌舞表演（需谒见厅）有概率挽回局面，纪念碑任务继续。</KCJK_Settings_Note>
+  <KCJK_Settings_SocialBonus>行贿：社交对成功率的影响（每个社交等级百分点）: {0}</KCJK_Settings_SocialBonus>
+  <KCJK_Settings_Note>说明：本模组是「空城计」的拓展，需同时启用「空城计」本体。访客到达后进入纪念碑内部即触发看破，低好感派系派验收团（发现即袭击），高好感派系派友好访客（发现后撤离）。可通过行贿（消耗银币并指派殖民者前往，社交等级越高越易成功）有概率挽回局面；歌舞表演需先研究「歌舞表演」科技解锁，且需谒见厅（王座）方可施展。纪念碑任务继续。</KCJK_Settings_Note>
+
+  <!-- 设置项 tooltip -->
+  <KCJK_Settings_SizeThreshold_Tooltip>此滑条为旧版本保留项。启用看破后，访客看破对所有采用空城计的纪念碑生效，不再受大小限制；调节此值不会改变访客触发范围，仅用于兼容旧存档与旧设置。</KCJK_Settings_SizeThreshold_Tooltip>
+  <KCJK_Settings_VisitorChance_Tooltip>访客每日到达概率。启用看破后，该概率将完全取代本体「保护期内每天被发现概率」：保护期内每天按此概率掷骰，成功则委托派系派访客实地验收，访客进入纪念碑内部即被看破；本体原来的「每天被发现概率」不再生效。设为 0% 则永不会派访客，空城计也不会败露。</KCJK_Settings_VisitorChance_Tooltip>
+  <KCJK_Settings_LowGoodwill_Tooltip>派系好感度低于此值时，将派出「验收团」（人数约为当前袭击点数对应的人数），被看破后立即转为袭击；好感度达到或高于此值时，只派 5 名友好访客，被看破后失望撤离。</KCJK_Settings_LowGoodwill_Tooltip>
+  <KCJK_Settings_BribeFactor_Tooltip>访客看破后，行贿所需银币按下式计算：行贿银币 = 任务点数 × 此系数。任务点数越大，纪念碑任务越难，行贿金额越高（符合原版按点数换算难度的逻辑）。</KCJK_Settings_BribeFactor_Tooltip>
+  <KCJK_Settings_HostileBribeMult_Tooltip>验收团（低好感派系）行贿金额会在基础行贿银币基础上额外乘以该倍率。验收团人数多、威胁大，默认收费更高（两倍），可在此下调或上调。若设为 1，则与友好访客收费相同。</KCJK_Settings_HostileBribeMult_Tooltip>
+  <KCJK_Settings_SuccessChance_Tooltip>行贿或歌舞表演挽回局面的基准成功率。行贿时，行贿成功率还会随指派的行贿者社交等级浮动：以社交 5 为基准，每高出 1 级成功率提高「每个社交等级百分点」设定值，每低 1 级则降低，最终限制在 10%~100% 之间。</KCJK_Settings_SuccessChance_Tooltip>
+  <KCJK_Settings_SocialBonus_Tooltip>行贿成功率随行贿者社交等级浮动的幅度（百分/社交级）。以社交 5 为基准（成功率=「行贿/歌舞成功率」设定），社交越高成功率越高、社交越低成功率越低。设为 0 则社交不再影响行贿成功率。</KCJK_Settings_SocialBonus_Tooltip>
+
+  <!-- 显示在「空城计」本体设置窗口里的提示（由看破运行时注入） -->
+  <KCJK_Settings_BaseDiscoverHidden_Note>提示：看破拓展模组已启用，本体的「保护期内每天被发现概率」已被访客看破机制取代并在此隐藏；请在看破拓展模组的设置中调整「访客每日到达概率」。</KCJK_Settings_BaseDiscoverHidden_Note>
 </LanguageData>

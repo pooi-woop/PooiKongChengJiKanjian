@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  空城计:看破 - 歌舞表演科技
+  ===========================================
+  后置科技：需先研究本体「空城计」(KCJ_EmptyCityStrategy) 才能解锁。
+  解锁后用歌舞表演挽回访客局面的能力被科技锁住；研究完成时会收到一封信，
+  提示该功能需要「谒见厅（王座）」才能使用。
+-->
+<Defs>
+
+  <ResearchProjectDef>
+    <defName>KCJK_PerformanceTech</defName>
+    <label>歌舞表演</label>
+    <description>研习如何在谒见厅（国王的王座之间）为访客献上一场惊艳的歌舞。此技一出，纵是来验收的访客也会被你的排场和底蕴折服。注意：此技艺需要建造谒见厅（王座）才能真正施展。</description>
+    <tab>KCJ_Tab_EmptyCity</tab>
+    <!-- 后置科技：必须先研究本体「空城计」 -->
+    <prerequisites>
+      <li>KCJ_EmptyCityStrategy</li>
+    </prerequisites>
+    <techLevel>Neolithic</techLevel>
+    <baseCost>400</baseCost>
+    <!-- 放置在本体「空城计」(0.00, 0.00) 的右侧 -->
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>0.00</researchViewY>
+    <discoveredLetterTitle>歌舞表演已解锁</discoveredLetterTitle>
+    <discoveredLetterText>你已参透在访客面前献上歌舞的秘密！\n\n不过，此技艺需要在「谒见厅（王座）」中才能真正施展。请建造或用王座围出一间谒见厅，才能在访客到来时使用歌舞表演。</discoveredLetterText>
+  </ResearchProjectDef>
+
+</Defs>

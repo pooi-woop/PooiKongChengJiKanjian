@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <KCJK_PerformanceTech.label>歌舞表演</KCJK_PerformanceTech.label>
+  <KCJK_PerformanceTech.description>研习如何在谒见厅（国王的王座之间）为访客献上一场惊艳的歌舞。此技一出，纵是来验收的访客也会被你的排场和底蕴折服。注意：此技艺需要建造谒见厅（王座）才能真正施展。</KCJK_PerformanceTech.description>
+  <KCJK_PerformanceTech.discoveredLetterTitle>歌舞表演已解锁</KCJK_PerformanceTech.discoveredLetterTitle>
+  <KCJK_PerformanceTech.discoveredLetterText>你已参透在访客面前献上歌舞的秘密！\n\n不过，此技艺需要在「谒见厅（王座）」中才能真正施展。请建造或用王座围出一间谒见厅，才能在访客到来时使用歌舞表演。</KCJK_PerformanceTech.discoveredLetterText>
+</LanguageData>

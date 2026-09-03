@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <KCJK_PerformanceTech.label>歌舞表演</KCJK_PerformanceTech.label>
+  <KCJK_PerformanceTech.description>謁見の間（王の玉座の間）で訪問者に華麗な歌舞を披露する術を習得する。この技を出せば、検分に訪れた査察団さえもあなたの威風と底力に感服するだろう。注：この技を本当に使うには謁見の間（玉座）を建てる必要がある。</KCJK_PerformanceTech.description>
+  <KCJK_PerformanceTech.discoveredLetterTitle>歌舞表演が解放されました</KCJK_PerformanceTech.discoveredLetterTitle>
+  <KCJK_PerformanceTech.discoveredLetterText>あなたは訪問者の前で歌舞を披露する秘術を極めました！\n\nただし、この技は「謁見の間（玉座）」でこそ真価を発揮します。玉座を置いて謁見の間を作り、訪問者が来た時に歌舞表演を使えるようにしましょう。</KCJK_PerformanceTech.discoveredLetterText>
+</LanguageData>

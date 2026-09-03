@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 辅助生成 -->
+<!-- 空城计:看破 —— 行贿任务。
+     指派一名殖民者走到访客面前执行行贿交易（原因见 C# JobDriver_Bribe）。
+     行贿也不再是"面板一点即中"，而是需要小人真正前往，SOCIAL 社交等级越高越容易成功。 -->
+<Defs>
+  <JobDef>
+    <defName>KCJK_Bribe</defName>
+    <driverClass>PooiKongChengJiKanjian.JobDriver_Bribe</driverClass>
+    <reportString>正在行贿访客。</reportString>
+    <alwaysShowWeapon>false</alwaysShowWeapon>
+  </JobDef>
+</Defs>

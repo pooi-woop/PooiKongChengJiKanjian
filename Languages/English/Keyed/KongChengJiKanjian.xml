@@ -2,9 +2,9 @@
 <LanguageData>
   <!-- Visitor notifications -->
   <KCJK_Visitors_Friendly_Label>Empty Fort · Friendly Visitors</KCJK_Visitors_Friendly_Label>
-  <KCJK_Visitors_Friendly_Text>{0} has sent {1} visitors to inspect the monument construction. They seem interested in this grand structure and are approaching it...</KCJK_Visitors_Friendly_Text>
+  <KCJK_Visitors_Friendly_Text>{0} has sent {1} visitors to inspect the monument construction. They seem interested in this grand structure and are approaching it...\n\nThe Empty Fort is not certain to be exposed - you may still try to bribe them or put on a performance, with a chance to salvage the situation undetected.</KCJK_Visitors_Friendly_Text>
   <KCJK_Visitors_Hostile_Label>Empty Fort · Inspection Team</KCJK_Visitors_Hostile_Label>
-  <KCJK_Visitors_Hostile_Text>{0} has dispatched an inspection team of {1} to check the monument. They don't look friendly!</KCJK_Visitors_Hostile_Text>
+  <KCJK_Visitors_Hostile_Text>{0} has dispatched an inspection team of {1} to check the monument. They don't look friendly!\n\nThe Empty Fort is not certain to fail - you may still try to bribe them, with a chance to make the team leave undetected.</KCJK_Visitors_Hostile_Text>
 
   <!-- Discovery messages -->
   <KCJK_Discovered_Friendly>The visitors from {0} walked inside the monument and found it completely empty! The Empty Fort strategy has been exposed!</KCJK_Discovered_Friendly>
@@ -16,12 +16,20 @@
 
   <!-- Bribe -->
   <KCJK_Bribe_Label>Bribe</KCJK_Bribe_Label>
-  <KCJK_Bribe_Desc>Spend {0} silver to bribe the visitors. They may leave and save the situation.</KCJK_Bribe_Desc>
+  <KCJK_Bribe_Desc>Spend {0} silver and send a colonist to bribe the visitors. They may leave and save the situation. Higher Social skill means a better chance.</KCJK_Bribe_Desc>
+  <KCJK_Bribe_InProgress>Bribery in progress... waiting for the briber to arrive.</KCJK_Bribe_InProgress>
   <KCJK_Bribe_Title>Bribe the Visitors</KCJK_Bribe_Title>
-  <KCJK_Bribe_Text>Spend {0} silver to bribe the visitors.\n\nSuccess chance: {1}%</KCJK_Bribe_Text>
+  <KCJK_Bribe_Text>Bribing is no longer a single click - you must assign a colonist to personally walk to the visitors. This costs {0} silver.\n\nThe success chance depends on the briber's Social skill: the higher the Social skill, the more likely to succeed.</KCJK_Bribe_Text>
+  <KCJK_Bribe_Balance>The bribe costs {0} silver (colony has {1} silver).</KCJK_Bribe_Balance>
+  <KCJK_Bribe_SelectPawn>Choose the briber (higher Social = higher chance):</KCJK_Bribe_SelectPawn>
+  <KCJK_Bribe_Row>{0} · Social {1}\nSuccess chance {2}%</KCJK_Bribe_Row>
+  <KCJK_Bribe_SelectHint>Please select a briber above first.</KCJK_Bribe_SelectHint>
+  <KCJK_Bribe_NoBriber>There is no colonist available to send.</KCJK_Bribe_NoBriber>
+  <KCJK_Bribe_NoTarget>There are no reachable visitors to bribe.</KCJK_Bribe_NoTarget>
   <KCJK_Bribe_NoSilver>Not enough silver to bribe.</KCJK_Bribe_NoSilver>
-  <KCJK_Bribe_Confirm>Bribe</KCJK_Bribe_Confirm>
+  <KCJK_Bribe_Confirm>Send Briber</KCJK_Bribe_Confirm>
   <KCJK_Bribe_Cancel>Cancel</KCJK_Bribe_Cancel>
+  <KCJK_Bribe_Dispatched>{0} has been dispatched to bribe the visitors.</KCJK_Bribe_Dispatched>
   <KCJK_Bribe_Success>Bribe successful! The visitors leave satisfied, the Empty Fort remains undetected, and the monument quest continues!</KCJK_Bribe_Success>
   <KCJK_Bribe_Fail>Bribe failed! The visitors refuse the offering, and the situation is beyond saving.</KCJK_Bribe_Fail>
 
@@ -34,6 +42,7 @@
   <KCJK_Performance_Cancel>Cancel</KCJK_Performance_Cancel>
   <KCJK_Performance_Success>The performance was a triumph! The visitors are enchanted and leave satisfied, the Empty Fort remains undetected!</KCJK_Performance_Success>
   <KCJK_Performance_Fail>The performance failed to impress the visitors. The situation is beyond saving.</KCJK_Performance_Fail>
+  <KCJK_Performance_Locked_Tech>Research the "Grand Performance" technology to use this ability.</KCJK_Performance_Locked_Tech>
   <KCJK_NoThroneRoom>A throne room is required to hold a performance.</KCJK_NoThroneRoom>
 
   <!-- Salvage success -->
@@ -44,7 +53,21 @@
   <KCJK_Settings_SizeThreshold>Monument size threshold for visitor mechanic (exceeds this = discernment): {0}×{0}</KCJK_Settings_SizeThreshold>
   <KCJK_Settings_VisitorChance>Daily visitor arrival chance (percentage): {0}%</KCJK_Settings_VisitorChance>
   <KCJK_Settings_LowGoodwill>Low goodwill threshold (below this = inspection team, attacks on discovery): {0}</KCJK_Settings_LowGoodwill>
-  <KCJK_Settings_BribeSilver>Silver cost for bribe: {0}</KCJK_Settings_BribeSilver>
+  <KCJK_Settings_BribeFactor>Bribe cost = quest points × factor: {0}</KCJK_Settings_BribeFactor>
+  <KCJK_Settings_HostileBribeMult>Inspection team (hostile faction) bribe multiplier: {0}</KCJK_Settings_HostileBribeMult>
   <KCJK_Settings_SuccessChance>Bribe/Performance success rate (percentage): {0}%</KCJK_Settings_SuccessChance>
-  <KCJK_Settings_Note>Note: This is an extension mod for "Empty Fort Strategy (空城计)". Requires the base mod. When visitors enter the monument interior, the Empty Fort is exposed. Low goodwill factions send inspection teams (attack on discovery), high goodwill factions send friendly visitors (retreat on discovery). Bribe (costs silver) or Performance (requires throne room) can salvage the situation with a chance of success, allowing the monument quest to continue.</KCJK_Settings_Note>
+  <KCJK_Settings_SocialBonus>Bribe: Social impact on success (percentage per Social level): {0}</KCJK_Settings_SocialBonus>
+  <KCJK_Settings_Note>Note: This is an extension mod for "Empty Fort Strategy (空城计)". Requires the base mod. When visitors enter the monument interior, the Empty Fort is exposed. Low goodwill factions send inspection teams (attack on discovery), high goodwill factions send friendly visitors (retreat on discovery). Bribe (spend silver and dispatch a colonist; higher Social means a better chance) can salvage the situation; the Grand Performance requires researching the "Grand Performance" technology and a throne room to use.</KCJK_Settings_Note>
+
+  <!-- Setting tooltips -->
+  <KCJK_Settings_SizeThreshold_Tooltip>Legacy option kept for compatibility. While Discernment is active, visitor-based discernment applies to ALL Empty-Fort monuments regardless of size; this slider no longer affects visitor triggering and is only kept for old saves/settings.</KCJK_Settings_SizeThreshold_Tooltip>
+  <KCJK_Settings_VisitorChance_Tooltip>Daily chance that the commissioning faction sends visitors to inspect. While Discernment is active, this chance fully replaces the base mod's "daily discovery chance during the protection period": each day a roll determines whether visitors arrive; if they walk inside the monument interior, the Empty Fort is exposed. The base daily discovery chance no longer applies. Set to 0% to never send visitors (the Empty Fort will never be exposed).</KCJK_Settings_VisitorChance_Tooltip>
+  <KCJK_Settings_LowGoodwill_Tooltip>When the faction's goodwill is below this value, an "inspection team" is sent (roughly as many pawns as a raid would cost) that turns hostile immediately once exposed. At or above this value, only 5 friendly visitors are sent, who retreat in disappointment once exposed.</KCJK_Settings_LowGoodwill_Tooltip>
+  <KCJK_Settings_BribeFactor_Tooltip>Silver cost to bribe the visitors after they have seen through the fort, computed as: bribe cost = quest points × this factor. The harder the monument quest (higher points), the more expensive the bribe (matching the vanilla points-based difficulty scaling).</KCJK_Settings_BribeFactor_Tooltip>
+  <KCJK_Settings_HostileBribeMult_Tooltip>Multiplier applied to the base bribe cost for inspection teams (low-goodwill factions). They are numerous and threatening, so they charge more by default (x2); lower or raise it here. Set to 1 to charge the same as friendly visitors.</KCJK_Settings_HostileBribeMult_Tooltip>
+  <KCJK_Settings_SuccessChance_Tooltip>The base success chance of salvaging the situation via bribe or performance. For bribes, the actual success chance also varies with the dispatched briber's Social skill: Social 5 is the baseline; each level above raises the chance by the "Social impact" value, each level below lowers it, capped between 10% and 100%.</KCJK_Settings_SuccessChance_Tooltip>
+  <KCJK_Settings_SocialBonus_Tooltip>The amount (percentage per Social level) by which the bribe success chance varies with the briber's Social skill. Social 5 is the baseline (success = the "Bribe/Performance success rate" setting); higher Social raises it, lower Social lowers it. Set to 0 to make Social not affect bribery at all.</KCJK_Settings_SocialBonus_Tooltip>
+
+  <!-- Note shown in the base mod's settings window (injected at runtime by Discernment) -->
+  <KCJK_Settings_BaseDiscoverHidden_Note>Note: The Discernment (看破) extension mod is active. The base mod's "daily discovery chance during the protection period" has been replaced by the visitor-based discernment mechanic and is hidden here. Adjust the "daily visitor arrival chance" in the Discernment mod's settings instead.</KCJK_Settings_BaseDiscoverHidden_Note>
 </LanguageData>
