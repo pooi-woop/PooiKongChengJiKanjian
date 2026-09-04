@@ -6,7 +6,7 @@
 
   <author>PooiWoop</author>
 
-  <url>https://github.com/pooi-woop/PooiKongChengJi</url>
+  <url>https://github.com/pooi-woop/PooiKongChengJiKanjian</url>
 
   <supportedVersions>
     <li>1.6</li>
@@ -21,7 +21,7 @@
     <li>
       <packageId>pooiwoop.kongchengji</packageId>
       <displayName>空城计 (The Empty Fort Strategy)</displayName>
-      <downloadUrl>https://github.com/pooi-woop/PooiKongChengJi</downloadUrl>
+      <downloadUrl>https://github.com/pooi-woop/TheEmptyFortStrategy-KongChengJi</downloadUrl>
     </li>
     <li>
       <packageId>ludeon.rimworld.royalty</packageId>
@@ -40,7 +40,7 @@
 
 虚实之间，人心难测。
 
-欢迎任何形式的贡献与反馈：https://github.com/pooi-woop/PooiKongChengJi
+欢迎任何形式的贡献与反馈：https://github.com/pooi-woop/PooiKongChengJiKanjian
 
 ---
 ENGLISH
@@ -56,5 +56,5 @@ EXTENDED SETTINGS (hover a slider for full details):
 
 Between appearance and truth, the human heart is hard to read.
 
-Contributions and feedback are welcome: https://github.com/pooi-woop/PooiKongChengJi</description>
+Contributions and feedback are welcome: https://github.com/pooi-woop/PooiKongChengJiKanjian</description>
 </ModMetaData>
