@@ -6,6 +6,8 @@
 
   <author>PooiWoop</author>
 
+  <url>https://github.com/pooi-woop/PooiKongChengJi</url>
+
   <supportedVersions>
     <li>1.6</li>
   </supportedVersions>
@@ -32,21 +34,27 @@
 扩展设置（悬停滑条可查看完整说明）：
 · 访客每日到达概率 0~100%（默认 5%）。
 · 低好感阈值（默认 30）。
-· 行贿金额 0~5000（默认 500 银）。
+· 行贿金额 = 任务点数 × 系数（默认 0.5；验收团额外 ×2）。
 · 行贿/歌舞成功率 0~100%（默认 50%）。
+· 社交对行贿成功率的影响（默认每级 4%）。
 
 虚实之间，人心难测。
+
+欢迎任何形式的贡献与反馈：https://github.com/pooi-woop/PooiKongChengJi
 
 ---
 ENGLISH
 
-An extension to the Empty City Strategy mod. When a monument quest exceeds 13x13 in scale (adjustable), the questing faction sends visitors on a live inspection. A visitor strolling into the building's interior is guaranteed to see through the trick! Low-relation factions send a large "inspection team" that turns into a raid upon discovery; high-relation factions send only 5 people who withdraw after detecting it. You can try to salvage the situation with a 50% chance via bribery or a dance performance. The dance performance is a post-technology: research the base "Empty Fort Strategy", then the "Grand Performance" technology (unlock prompts that a throne room is needed), and it additionally requires a throne room.
+An extension to the Empty Fort Strategy mod. Once enabled, visitor-based discernment replaces the base mod's "daily discovery chance during the protection period": the commissioning faction sends visitors for an on-site inspection based on the daily visitor arrival chance, and a visitor stepping inside the building is exposed on the spot! Low-goodwill factions send a large "inspection team" that turns into a raid upon discovery; high-goodwill factions send only 5 people who retreat after seeing through the trick. You can try to salvage the situation with a chance via bribery or a grand performance. The grand performance is a post-technology: research the base "Empty Fort Strategy" first, then the "Grand Performance" technology (the unlock prompt notes that a throne room is needed), and it additionally requires a throne room to perform. Visitor discernment applies to all monuments using Empty Fort mode (the size-threshold slider is kept only for compatibility).
 
-EXTENDED SETTINGS:
-· Monument size threshold 0~100 (default 13×13).
+EXTENDED SETTINGS (hover a slider for full details):
 · Daily visitor arrival chance 0~100% (default 5%).
-· Bribe amount 0~5000 (default 500 silver).
-· Bribe/dance success chance 0~100% (default 50%).
+· Low-goodwill threshold (default 30).
+· Bribe cost = quest points × factor (default 0.5; inspection teams ×2 extra).
+· Bribe/performance success chance 0~100% (default 50%).
+· Social impact on bribe success (default 4% per Social level).
 
-Between appearance and truth, the human heart is hard to read.</description>
+Between appearance and truth, the human heart is hard to read.
+
+Contributions and feedback are welcome: https://github.com/pooi-woop/PooiKongChengJi</description>
 </ModMetaData>
