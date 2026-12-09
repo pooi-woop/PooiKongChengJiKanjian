@@ -1,7 +1,8 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net472</TargetFramework>
+    <!-- RimWorld 1.7 起目标框架为 net10.0 -->
+    <TargetFramework>net10.0</TargetFramework>
     <AssemblyName>PooiKongChengJiKanjian</AssemblyName>
     <RootNamespace>PooiKongChengJiKanjian</RootNamespace>
     <LangVersion>latest</LangVersion>
@@ -15,37 +16,42 @@
     <GenerateDocumentationFile>false</GenerateDocumentationFile>
   </PropertyGroup>
 
+  <!--
+    游戏安装根目录（含 Assembly-CSharp.dll / RimWorld.dll / UnityStubs.dll）。
+    优先用 -p:RimWorldPath=... 或环境变量 RIMWORLD_DIR；
+    都没给时按标准 mod 安装位置（<RimWorld>\Mods\<本 mod>\Source\PooiKongChengJiKanjian）反推四级。
+  -->
+  <PropertyGroup Condition="'$(RimWorldPath)' == '' and '$(RIMWORLD_DIR)' != ''">
+    <RimWorldPath>$(RIMWORLD_DIR)</RimWorldPath>
+  </PropertyGroup>
   <PropertyGroup Condition="'$(RimWorldPath)' == ''">
-    <RimWorldPath>$(MSBuildThisFileDirectory)..\..\..\..\..\RimWorld</RimWorldPath>
+    <RimWorldPath>$(MSBuildThisFileDirectory)..\..\..\..</RimWorldPath>
+  </PropertyGroup>
+
+  <!-- Harmony mod 的 1.7 程序集（只作编译引用，不复制进 Assemblies/） -->
+  <PropertyGroup Condition="'$(HarmonyPath)' == '' and '$(HARMONY_DIR)' != ''">
+    <HarmonyPath>$(HARMONY_DIR)</HarmonyPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(HarmonyPath)' == ''">
+    <HarmonyPath>$(RimWorldPath)\..\..\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll</HarmonyPath>
   </PropertyGroup>
 
   <ItemGroup>
+    <!-- 1.7：游戏程序集在安装根目录，Unity 类型由 UnityStubs.dll 提供 -->
     <Reference Include="Assembly-CSharp">
-      <HintPath>$(RimWorldPath)\RimWorldWin64_Data\Managed\Assembly-CSharp.dll</HintPath>
+      <HintPath>$(RimWorldPath)\Assembly-CSharp.dll</HintPath>
       <Private>false</Private>
     </Reference>
-    <Reference Include="UnityEngine">
-      <HintPath>$(RimWorldPath)\RimWorldWin64_Data\Managed\UnityEngine.dll</HintPath>
+    <Reference Include="RimWorld">
+      <HintPath>$(RimWorldPath)\RimWorld.dll</HintPath>
       <Private>false</Private>
     </Reference>
-    <Reference Include="UnityEngine.CoreModule">
-      <HintPath>$(RimWorldPath)\RimWorldWin64_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="UnityEngine.IMGUIModule">
-      <HintPath>$(RimWorldPath)\RimWorldWin64_Data\Managed\UnityEngine.IMGUIModule.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="UnityEngine.TextRenderingModule">
-      <HintPath>$(RimWorldPath)\RimWorldWin64_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="UnityEngine.UI">
-      <HintPath>$(RimWorldPath)\RimWorldWin64_Data\Managed\UnityEngine.UI.dll</HintPath>
+    <Reference Include="UnityStubs">
+      <HintPath>$(RimWorldPath)\UnityStubs.dll</HintPath>
       <Private>false</Private>
     </Reference>
     <Reference Include="0Harmony">
-      <HintPath>$(RimWorldPath)\..\..\workshop\content\294100\2009463077\current\Assemblies\0Harmony.dll</HintPath>
+      <HintPath>$(HarmonyPath)</HintPath>
       <Private>false</Private>
     </Reference>
     <Reference Include="PooiKongChengJi">

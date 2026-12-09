@@ -366,6 +366,11 @@ namespace PooiKongChengJiKanjian
         public int briberPawnId = -1;  // 正在前往行贿的行贿者 thingIDNumber（-1 = 未在行贿）
         public float questPoints;      // 关联任务点数（用于按点数动态计费行贿金额）
 
+        // 运行时缓存（不写入存档）：避免每 250 tick 都重新计算草图包围盒
+        public Sketch cachedSketch;
+        public IntVec3 cachedMarkerPos;
+        public CellRect cachedInteriorRect;
+
         public void ExposeData()
         {
             Scribe_Values.Look(ref monumentId, "monumentId", 0);
@@ -387,6 +392,10 @@ namespace PooiKongChengJiKanjian
     public class GameComponent_Kanjian : GameComponent
     {
         public List<VisitorGroupState> visitorGroups = new List<VisitorGroupState>();
+
+        // 运行时查找缓存：每 250 tick 只重建一次，避免为每个访客/每组扫描全图
+        private readonly Dictionary<int, Pawn> pawnLookup = new Dictionary<int, Pawn>();
+        private readonly Dictionary<int, MonumentMarker> markerLookup = new Dictionary<int, MonumentMarker>();
 
         public GameComponent_Kanjian(Game game) { }
 
@@ -593,6 +602,35 @@ namespace PooiKongChengJiKanjian
             }
         }
 
+        /// <summary>
+        /// 每轮只扫一次地图，把当前地图的 Pawn / MonumentMarker 放进字典。
+        /// 原实现每个访客都做一次 AllPawnsSpawned 全扫、每组都做一次 AllThings 全扫，
+        /// 250 tick 轮询时开销随地图物体数增长；改成 O(Pawn + Marker) 后轮询本身就很便宜。
+        /// </summary>
+        private void BuildLookups(Map map)
+        {
+            pawnLookup.Clear();
+            IReadOnlyList<Pawn> allPawns = map.mapPawns.AllPawnsSpawned;
+            for (int i = 0; i < allPawns.Count; i++)
+            {
+                Pawn p = allPawns[i];
+                if (p != null)
+                {
+                    pawnLookup[p.thingIDNumber] = p;
+                }
+            }
+
+            markerLookup.Clear();
+            List<Thing> markers = map.listerThings.ThingsOfDef(ThingDefOf.MonumentMarker);
+            for (int i = 0; i < markers.Count; i++)
+            {
+                if (markers[i] is MonumentMarker m)
+                {
+                    markerLookup[m.thingIDNumber] = m;
+                }
+            }
+        }
+
         private void TickVisitors()
         {
             if (visitorGroups == null || visitorGroups.Count == 0) return;
@@ -600,6 +638,7 @@ namespace PooiKongChengJiKanjian
             Map map = Find.CurrentMap;
             if (map == null) return;
 
+            BuildLookups(map);
             var originalComp = Current.Game.GetComponent<GameComponent_KongChengJi>();
 
             for (int i = visitorGroups.Count - 1; i >= 0; i--)
@@ -616,7 +655,7 @@ namespace PooiKongChengJiKanjian
                 List<Pawn> pawns = new List<Pawn>();
                 for (int j = gs.pawnIds.Count - 1; j >= 0; j--)
                 {
-                    Pawn pawn = map.mapPawns.AllPawnsSpawned.FirstOrDefault(p => p.thingIDNumber == gs.pawnIds[j]);
+                    pawnLookup.TryGetValue(gs.pawnIds[j], out Pawn pawn);
                     if (pawn == null || pawn.Destroyed || !pawn.Spawned)
                     {
                         gs.pawnIds.RemoveAt(j);
@@ -631,9 +670,7 @@ namespace PooiKongChengJiKanjian
                 }
 
                 // 获取纪念碑
-                MonumentMarker marker = map.listerThings.AllThings
-                    .OfType<MonumentMarker>()
-                    .FirstOrDefault(t => t.thingIDNumber == gs.monumentId);
+                markerLookup.TryGetValue(gs.monumentId, out MonumentMarker marker);
                 if (marker == null)
                 {
                     // 纪念碑没了，清理
@@ -646,8 +683,7 @@ namespace PooiKongChengJiKanjian
                 if (gs.briberPawnId >= 0)
                 {
                     bool valid = false;
-                    Pawn briber = map.mapPawns.AllPawnsSpawned
-                        .FirstOrDefault(p => p.thingIDNumber == gs.briberPawnId);
+                    pawnLookup.TryGetValue(gs.briberPawnId, out Pawn briber);
                     if (briber != null && !briber.Destroyed && briber.Spawned && !briber.Downed
                         && briber.jobs?.curJob?.def != null
                         && briber.jobs.curJob.def.defName == "KCJK_Bribe")
@@ -692,14 +728,7 @@ namespace PooiKongChengJiKanjian
 
                 // 检查是否已有访客进入纪念碑内部
                 if (marker.sketch == null) continue;
-                CellRect monumentRect = marker.sketch.OccupiedRect;
-                monumentRect = monumentRect.MovedBy(marker.Position);
-
-                // 排除外墙一圈（只检查内部）
-                CellRect interiorRect = new CellRect(
-                    monumentRect.minX + 1, monumentRect.minZ + 1,
-                    monumentRect.Width - 2, monumentRect.Height - 2
-                );
+                CellRect interiorRect = GetCachedInteriorRect(gs, marker);
                 if (interiorRect.Width <= 0 || interiorRect.Height <= 0) continue;
 
                 foreach (Pawn pawn in pawns)
@@ -712,6 +741,21 @@ namespace PooiKongChengJiKanjian
                     }
                 }
             }
+        }
+
+        /// <summary>缓存纪念碑内部矩形：只有草图或位置变化时才重算，避免每 250 tick 重新取包围盒。</summary>
+        private static CellRect GetCachedInteriorRect(VisitorGroupState gs, MonumentMarker marker)
+        {
+            if (gs.cachedSketch != marker.sketch || gs.cachedMarkerPos != marker.Position)
+            {
+                CellRect monumentRect = marker.sketch.OccupiedRect.MovedBy(marker.Position);
+                gs.cachedInteriorRect = new CellRect(
+                    monumentRect.minX + 1, monumentRect.minZ + 1,
+                    monumentRect.Width - 2, monumentRect.Height - 2);
+                gs.cachedSketch = marker.sketch;
+                gs.cachedMarkerPos = marker.Position;
+            }
+            return gs.cachedInteriorRect;
         }
 
         /// <summary>触发发现：根据派系关系执行不同逻辑。</summary>
@@ -876,8 +920,15 @@ namespace PooiKongChengJiKanjian
             if (gs == null) return null;
             Map map = Find.CurrentMap;
             if (map == null) return null;
-            return map.listerThings.AllThings.OfType<MonumentMarker>()
-                .FirstOrDefault(t => t.thingIDNumber == gs.monumentId);
+            List<Thing> markers = map.listerThings.ThingsOfDef(ThingDefOf.MonumentMarker);
+            for (int i = 0; i < markers.Count; i++)
+            {
+                if (markers[i] is MonumentMarker m && m.thingIDNumber == gs.monumentId)
+                {
+                    return m;
+                }
+            }
+            return null;
         }
 
         private Faction GetQuestFaction(Quest q)

@@ -62,6 +62,10 @@
 
 ## 兼容性
 
+- 适用于 **RimWorld 1.7**（Waylith 引擎 / .NET 10）。
+
+- 访客检测仍为每 250 tick 一次、踏进内部即败露；但改为缓存的 Pawn / MonumentMarker 查找，不再对每个访客做全图扫描，轮询开销显著降低。
+
 - 启用看破后，本体的「每日发现概率」设置会被隐藏（本体设置窗口会显示提示，指引你到看破设置中调整「访客每日到达概率」）。
 - 看破通过运行时补丁拦截本体逻辑，**不修改本体任何文件**，可随时独立启停。
 - 支持本地化：简体中文、English、日本語。
@@ -139,6 +143,10 @@ Facing the visitors, you are not helpless: you can **bribe** them, or — once u
 
 ## Compatibility
 
+- Requires **RimWorld 1.7** (Waylith engine / .NET 10).
+
+- Visitor detection still runs every 250 ticks and triggers as soon as a visitor steps inside, but now uses cached Pawn / MonumentMarker lookups instead of full-map scans per visitor, greatly reducing polling cost.
+
 - While Discernment is enabled, the base mod's "daily discovery chance" setting is hidden (the base settings window shows a note directing you to the "daily visitor arrival chance" in Discernment's settings).
 - Discernment intercepts the base mod's logic at runtime via patches — **it does not modify any base-mod files**, and can be enabled/disabled independently.
 - Localization: Simplified Chinese, English, Japanese.
@@ -215,6 +223,10 @@ Open source project; the code is released under the MIT License.
 - **RimWorld - Royalty**（必須。記念碑クエストは Royalty 由来、歌舞表演には玉座が必要）
 
 ## 互換性
+
+- **RimWorld 1.7**（Waylith エンジン / .NET 10）対応。
+
+- 訪問者の検出は従来どおり 250 tick ごと、内部に踏み込んだ瞬間に露見します。ただし Pawn / MonumentMarker をキャッシュして参照するよう変更し、訪問者ごとの全マップ走査を廃止したため、ポーリング負荷を大幅に削減しました。
 
 - 看破を有効にすると、ベースMODの「1日あたりの発見確率」設定は非表示になります（ベースMODの設定画面に、看破の「訪問者の1日あたりの到着確率」を調整するよう案内する注記が表示されます）。
 - 看破はランタイムのパッチでベースMODのロジックを差し替えます。**ベースMODのファイルは一切変更しません**。独立して有効/無効にできます。
